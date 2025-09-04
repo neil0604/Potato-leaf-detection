@@ -1,0 +1,16 @@
+# Ignore Python virtual environments and cache
+/venv/
+/.venv/
+__pycache__/
+*.pyc
+
+# Ignore the entire dataset folder
+# Datasets should not be part of the repository.
+/plantVillage/
+
+
+
+# Ignore any large zip files
+*.zip
+*.rar
+*.7z
